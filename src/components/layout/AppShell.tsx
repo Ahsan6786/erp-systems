@@ -8,6 +8,7 @@ import {
   ChevronDown,
   ChevronsLeft,
   ChevronsRight,
+  Home,
   Menu,
   Package,
   Truck,
@@ -384,8 +385,8 @@ export function AppShell({ children }: { children: React.ReactNode }) {
         </div>
       </nav>
 
-      {/* Bottom User Card with Solid Custom Role Switcher */}
-      <div className="p-3 border-t border-[#23252A] relative">
+      {/* Bottom User Card with Solid Custom Role Switcher + Home */}
+      <div className="p-3 border-t border-[#23252A] relative space-y-2">
         <button
           type="button"
           onClick={() => setRoleMenuOpen((o) => !o)}
@@ -451,6 +452,18 @@ export function AppShell({ children }: { children: React.ReactNode }) {
             </div>
           </>
         )}
+
+        <Link
+          href="/"
+          title="Home"
+          className={cn(
+            "flex items-center gap-2.5 rounded-lg text-xs text-[#9CA3AF] hover:bg-[#1C1D22] hover:text-white transition-colors",
+            collapsed ? "h-9 w-9 mx-auto justify-center" : "px-2 py-1.5"
+          )}
+        >
+          <Home className="w-4 h-4 shrink-0" />
+          {!collapsed && <span>Home</span>}
+        </Link>
       </div>
     </div>
   );

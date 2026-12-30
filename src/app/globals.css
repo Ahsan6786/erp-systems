@@ -1,4 +1,5 @@
 @import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *, [data-theme="dark"], [data-theme="dark"] *));
 
 :root {
   --background: #ffffff;
@@ -44,8 +45,10 @@ html[data-theme="dark"] [class~="bg-white"] {
 
 html.dark [class~="bg-[#F7F8FA]"],
 html.dark [class~="bg-[#FAFAFB]"],
+html.dark [class~="bg-[#F5F6FA]"],
 html[data-theme="dark"] [class~="bg-[#F7F8FA]"],
-html[data-theme="dark"] [class~="bg-[#FAFAFB]"] {
+html[data-theme="dark"] [class~="bg-[#FAFAFB]"],
+html[data-theme="dark"] [class~="bg-[#F5F6FA]"] {
   background-color: #0f1115 !important;
 }
 
@@ -56,8 +59,10 @@ html[data-theme="dark"] [class~="bg-[#F3F4F6]"] {
 
 html.dark [class~="border-[#E5E7EB]"],
 html.dark [class~="border-[#F3F4F6]"],
+html.dark [class~="border-[#D1D5DB]"],
 html[data-theme="dark"] [class~="border-[#E5E7EB]"],
-html[data-theme="dark"] [class~="border-[#F3F4F6]"] {
+html[data-theme="dark"] [class~="border-[#F3F4F6]"],
+html[data-theme="dark"] [class~="border-[#D1D5DB]"] {
   border-color: #262932 !important;
 }
 
@@ -69,7 +74,9 @@ html[data-theme="dark"] [class~="divide-[#F3F4F6]"] > :not(:last-child) {
 }
 
 html.dark [class~="text-[#172B4D]"],
-html[data-theme="dark"] [class~="text-[#172B4D]"] {
+html.dark [class~="text-[#0D0E12]"],
+html[data-theme="dark"] [class~="text-[#172B4D]"],
+html[data-theme="dark"] [class~="text-[#0D0E12]"] {
   color: #f3f4f6 !important;
 }
 
@@ -80,14 +87,38 @@ html[data-theme="dark"] [class~="text-[#4B5563]"] {
 
 html.dark [class~="text-[#6B7280]"],
 html.dark [class~="text-[#9CA3AF]"],
+html.dark [class~="text-[#525866]"],
 html[data-theme="dark"] [class~="text-[#6B7280]"],
-html[data-theme="dark"] [class~="text-[#9CA3AF]"] {
+html[data-theme="dark"] [class~="text-[#9CA3AF]"],
+html[data-theme="dark"] [class~="text-[#525866]"] {
   color: #9ca3af !important;
 }
 
+html.dark [class~="hover:text-[#172B4D]"]:hover,
+html[data-theme="dark"] [class~="hover:text-[#172B4D]"]:hover {
+  color: #f3f4f6 !important;
+}
+
 html.dark [class~="hover:bg-[#F7F8FA]"]:hover,
-html[data-theme="dark"] [class~="hover:bg-[#F7F8FA]"]:hover {
+html.dark [class~="hover:bg-[#F3F4F6]"]:hover,
+html[data-theme="dark"] [class~="hover:bg-[#F7F8FA]"]:hover,
+html[data-theme="dark"] [class~="hover:bg-[#F3F4F6]"]:hover {
   background-color: #1e2128 !important;
+}
+
+html.dark [class~="bg-[#FFFBEB]"],
+html[data-theme="dark"] [class~="bg-[#FFFBEB]"] {
+  background-color: rgba(217, 119, 6, 0.14) !important;
+}
+
+html.dark [class~="border-[#FDE68A]"],
+html[data-theme="dark"] [class~="border-[#FDE68A]"] {
+  border-color: rgba(217, 119, 6, 0.35) !important;
+}
+
+html.dark [class~="text-[#92400E]"],
+html[data-theme="dark"] [class~="text-[#92400E]"] {
+  color: #fcd34d !important;
 }
 
 html.dark input,
